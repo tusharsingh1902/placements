@@ -1,4 +1,18 @@
 'use strict';
+
+// Google Analytics 4 — shared across blog pages.
+(() => {
+  const id = 'G-ETHNFHEN0T';
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', id, {allow_google_signals: false, allow_ad_personalization_signals: false});
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.appendChild(script);
+})();
+
 (() => {
 const $ = s => document.querySelector(s);
 const all = s => [...document.querySelectorAll(s)];
