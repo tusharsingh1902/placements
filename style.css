@@ -1,9 +1,9 @@
-@font-face{font-family:DM;src:url(/assets/fonts/sans.woff);font-display:swap}
-@font-face{font-family:DM;src:url(/assets/fonts/sans-bold.woff);font-weight:700;font-display:swap}
-@font-face{font-family:Fraunces;src:url(/assets/fonts/title.woff);font-weight:700;font-display:swap}
-@font-face{font-family:Fraunces;src:url(/assets/fonts/title-italic.woff);font-weight:700;font-style:italic;font-display:swap}
-@font-face{font-family:Lora;src:url(/assets/fonts/body.woff);font-display:swap}
-@font-face{font-family:Lora;src:url(/assets/fonts/body-bold.woff);font-display:swap;font-weight:700}
+@font-face{font-family:DM;src:url(/placements/assets/fonts/sans.woff);font-display:swap}
+@font-face{font-family:DM;src:url(/placements/assets/fonts/sans-bold.woff);font-weight:700;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/placements/assets/fonts/title.woff);font-weight:700;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/placements/assets/fonts/title-italic.woff);font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:Lora;src:url(/placements/assets/fonts/body.woff);font-display:swap}
+@font-face{font-family:Lora;src:url(/placements/assets/fonts/body-bold.woff);font-display:swap;font-weight:700}
 :root{--ink:#111d32;--blue:#2256d8;--sub:#47556a;--muted:#59677b;--line:#e1e6ee;--light:#eef4ff;--paper:white}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:104px}
