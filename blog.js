@@ -38,9 +38,9 @@ document.addEventListener('click', e => {
 });
 if($('#interviews')){
   function currentSection(){
-    const key=location.hash==='#interviews' ? '/#interviews' : '/';
+    const key=location.hash==='#interviews' ? '/placements/#interviews' : '/placements/';
     for(const a of nav.querySelectorAll('a')){
-      if(a.getAttribute('href')===key)a.setAttribute('aria-current',key==='/'?'page':'location');
+      if(a.getAttribute('href')===key)a.setAttribute('aria-current',key==='/placements/'?'page':'location');
       else a.removeAttribute('aria-current');
     }
   }
@@ -132,7 +132,7 @@ async function openSearch(){
   if(!posts){
     message('Loading posts…');
     try{
-      const response=await fetch('/search.json');
+      const response=await fetch('/placements/search.json');
       if(!response.ok) throw new Error();
       posts=await response.json();
     } catch {
@@ -157,7 +157,7 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape' && nav.classList.contains('open')){
     toggleMenu(false);menu.focus();
   }
-  if((e.key==='/' && !search.open && !e.ctrlKey&&!e.metaKey)||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k')){
+  if((e.key==='/placements/' && !search.open && !e.ctrlKey&&!e.metaKey)||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k')){
     e.preventDefault();openSearch();
   }
 });
